@@ -1,0 +1,12 @@
+@'
+venv/
+__pycache__/
+*.pyc
+dataset/
+dataset5/
+runs/
+outputs/
+.env
+.streamlit/secrets.toml
+.DS_Store
+'@ | Set-Content -Encoding UTF8 .\.gitignore
